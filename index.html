@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan 1</title>
+</head>
+<body>
+
+  <h2>Form Registrasi</h2>
+
+  <form id="form-registrasi">
+    <label for="namaDepan">Nama Depan:</label><br>
+    <input type="text" id="namaDepan" name="namaDepan" required><br><br>
+
+    <label for="namaBelakang">Nama Belakang:</label><br>
+    <input type="text" id="namaBelakang" name="namaBelakang" required><br><br>
+
+    <!-- Tombol tidak submit form, hanya jalankan JS -->
+    <button type="button" onclick="kirim()">Kirim</button>
+  </form>
+
+  <script>
+    function kirim() {
+      const namaDepan = document.getElementById("namaDepan").value;
+      const namaBelakang = document.getElementById("namaBelakang").value;
+      console.log("Nama Lengkap : " + namaDepan + " " + namaBelakang);
+    }
+  </script>
+
+</body>
+</html>s
